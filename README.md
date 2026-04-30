@@ -1,5 +1,5 @@
 # Hi, I'm Mfoniso 👋☺️
-I’m currently transitioning from Web3 content creation into AI automation and no-code systems. I build simple tools and workflows that solve real problems using AI and automation platforms.
+I build simple tools and workflows that solve real problems using AI and automation platforms.
 
 # What I do
 - AI-powered automation systems
